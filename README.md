@@ -1,4 +1,4 @@
-# Menelil — illustrations by Anna Lovsky
+# Menelil · art by Anna Lovsky
 
 A curated gallery of original illustrations by Anna Lovsky, published at [menelil.com](https://menelil.com).
 
