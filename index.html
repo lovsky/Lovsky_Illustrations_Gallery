@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lovsky Illustrations</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background:#fdf6ee; font-family:'Georgia',serif; color:#4a3728; min-height:100vh; }
+  header { text-align:center; padding:60px 20px 30px; border-bottom:1px solid #d4bba0; background:linear-gradient(180deg,#f5e8d6 0%,#fdf6ee 100%); }
+  header h1 { font-size:clamp(2rem,5vw,3.6rem); letter-spacing:.12em; color:#6b3f1e; font-weight:normal; text-transform:uppercase; }
+  .subtitle { margin-top:12px; font-size:1rem; color:#9c7a5a; letter-spacing:.2em; text-transform:uppercase; }
+  .divider { width:80px; height:2px; background:#c9905a; margin:20px auto; border-radius:2px; }
+  .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:18px; padding:40px 30px; max-width:1400px; margin:0 auto; }
+  .card { background:#fff9f2; border:1px solid #e3cdb0; border-radius:4px; overflow:hidden; cursor:pointer; transition:transform .2s,box-shadow .2s; }
+  .card:hover { transform:translateY(-4px); box-shadow:0 10px 30px rgba(107,63,30,.15); }
+  .card img { width:100%; height:260px; object-fit:cover; display:block; }
+  .lightbox { display:none; position:fixed; inset:0; background:rgba(30,18,10,.92); z-index:1000; align-items:center; justify-content:center; flex-direction:column; }
+  .lightbox.active { display:flex; }
+  .lightbox img { max-width:90vw; max-height:82vh; border-radius:4px; box-shadow:0 20px 60px rgba(0,0,0,.5); object-fit:contain; }
+  .lb-close { position:absolute; top:20px; right:30px; font-size:2rem; color:#e8d5be; cursor:pointer; background:none; border:none; }
+  .lb-nav { display:flex; gap:30px; margin-top:18px; }
+  .lb-nav button { background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.25); color:#e8d5be; padding:10px 28px; font-size:1.1rem; cursor:pointer; border-radius:3px; transition:background .15s; }
+  .lb-nav button:hover { background:rgba(255,255,255,.2); }
+  .lb-counter { color:#b89a7a; margin-top:10px; font-size:.9rem; letter-spacing:.1em; }
+  footer { text-align:center; padding:40px 20px; border-top:1px solid #d4bba0; background:#f5e8d6; }
+  .copyright { font-size:.95rem; color:#7a5438; line-height:1.8; }
+  .copyright strong { display:block; font-size:1.05rem; color:#5a3318; letter-spacing:.05em; margin-bottom:6px; }
+  .legal { margin:14px auto 0; font-size:.8rem; color:#a07858; max-width:600px; line-height:1.7; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Lovsky Illustrations</h1>
+  <div class="divider"></div>
+  <p class="subtitle">Original Artwork &nbsp;·&nbsp; All Rights Reserved</p>
+</header>
+<div class="gallery">
+<div class="card" onclick="openLightbox(0)"><img src="images/thumbs/01.jpg" loading="lazy" alt="Illustration 1"></div>
+<div class="card" onclick="openLightbox(1)"><img src="images/thumbs/02.jpg" loading="lazy" alt="Illustration 2"></div>
+<div class="card" onclick="openLightbox(2)"><img src="images/thumbs/03.jpg" loading="lazy" alt="Illustration 3"></div>
+<div class="card" onclick="openLightbox(3)"><img src="images/thumbs/04.jpg" loading="lazy" alt="Illustration 4"></div>
+<div class="card" onclick="openLightbox(4)"><img src="images/thumbs/05.jpg" loading="lazy" alt="Illustration 5"></div>
+<div class="card" onclick="openLightbox(5)"><img src="images/thumbs/06.jpg" loading="lazy" alt="Illustration 6"></div>
+<div class="card" onclick="openLightbox(6)"><img src="images/thumbs/07.jpg" loading="lazy" alt="Illustration 7"></div>
+<div class="card" onclick="openLightbox(7)"><img src="images/thumbs/08.jpg" loading="lazy" alt="Illustration 8"></div>
+<div class="card" onclick="openLightbox(8)"><img src="images/thumbs/09.jpg" loading="lazy" alt="Illustration 9"></div>
+<div class="card" onclick="openLightbox(9)"><img src="images/thumbs/10.jpg" loading="lazy" alt="Illustration 10"></div>
+<div class="card" onclick="openLightbox(10)"><img src="images/thumbs/11.jpg" loading="lazy" alt="Illustration 11"></div>
+<div class="card" onclick="openLightbox(11)"><img src="images/thumbs/12.jpg" loading="lazy" alt="Illustration 12"></div>
+<div class="card" onclick="openLightbox(12)"><img src="images/thumbs/13.jpg" loading="lazy" alt="Illustration 13"></div>
+<div class="card" onclick="openLightbox(13)"><img src="images/thumbs/14.jpg" loading="lazy" alt="Illustration 14"></div>
+<div class="card" onclick="openLightbox(14)"><img src="images/thumbs/15.jpg" loading="lazy" alt="Illustration 15"></div>
+<div class="card" onclick="openLightbox(15)"><img src="images/thumbs/16.jpg" loading="lazy" alt="Illustration 16"></div>
+<div class="card" onclick="openLightbox(16)"><img src="images/thumbs/17.jpg" loading="lazy" alt="Illustration 17"></div>
+<div class="card" onclick="openLightbox(17)"><img src="images/thumbs/18.jpg" loading="lazy" alt="Illustration 18"></div>
+<div class="card" onclick="openLightbox(18)"><img src="images/thumbs/19.jpg" loading="lazy" alt="Illustration 19"></div>
+<div class="card" onclick="openLightbox(19)"><img src="images/thumbs/20.jpg" loading="lazy" alt="Illustration 20"></div>
+<div class="card" onclick="openLightbox(20)"><img src="images/thumbs/21.jpg" loading="lazy" alt="Illustration 21"></div>
+<div class="card" onclick="openLightbox(21)"><img src="images/thumbs/22.jpg" loading="lazy" alt="Illustration 22"></div>
+<div class="card" onclick="openLightbox(22)"><img src="images/thumbs/23.jpg" loading="lazy" alt="Illustration 23"></div>
+<div class="card" onclick="openLightbox(23)"><img src="images/thumbs/24.jpg" loading="lazy" alt="Illustration 24"></div>
+<div class="card" onclick="openLightbox(24)"><img src="images/thumbs/25.jpg" loading="lazy" alt="Illustration 25"></div>
+<div class="card" onclick="openLightbox(25)"><img src="images/thumbs/26.jpg" loading="lazy" alt="Illustration 26"></div>
+<div class="card" onclick="openLightbox(26)"><img src="images/thumbs/27.jpg" loading="lazy" alt="Illustration 27"></div>
+<div class="card" onclick="openLightbox(27)"><img src="images/thumbs/28.jpg" loading="lazy" alt="Illustration 28"></div>
+<div class="card" onclick="openLightbox(28)"><img src="images/thumbs/29.jpg" loading="lazy" alt="Illustration 29"></div>
+<div class="card" onclick="openLightbox(29)"><img src="images/thumbs/30.jpg" loading="lazy" alt="Illustration 30"></div>
+<div class="card" onclick="openLightbox(30)"><img src="images/thumbs/31.jpg" loading="lazy" alt="Illustration 31"></div>
+<div class="card" onclick="openLightbox(31)"><img src="images/thumbs/32.jpg" loading="lazy" alt="Illustration 32"></div>
+<div class="card" onclick="openLightbox(32)"><img src="images/thumbs/33.jpg" loading="lazy" alt="Illustration 33"></div>
+<div class="card" onclick="openLightbox(33)"><img src="images/thumbs/34.jpg" loading="lazy" alt="Illustration 34"></div>
+<div class="card" onclick="openLightbox(34)"><img src="images/thumbs/35.jpg" loading="lazy" alt="Illustration 35"></div>
+<div class="card" onclick="openLightbox(35)"><img src="images/thumbs/36.jpg" loading="lazy" alt="Illustration 36"></div>
+<div class="card" onclick="openLightbox(36)"><img src="images/thumbs/37.jpg" loading="lazy" alt="Illustration 37"></div>
+<div class="card" onclick="openLightbox(37)"><img src="images/thumbs/38.jpg" loading="lazy" alt="Illustration 38"></div>
+<div class="card" onclick="openLightbox(38)"><img src="images/thumbs/39.jpg" loading="lazy" alt="Illustration 39"></div>
+<div class="card" onclick="openLightbox(39)"><img src="images/thumbs/40.jpg" loading="lazy" alt="Illustration 40"></div>
+<div class="card" onclick="openLightbox(40)"><img src="images/thumbs/41.jpg" loading="lazy" alt="Illustration 41"></div>
+<div class="card" onclick="openLightbox(41)"><img src="images/thumbs/42.jpg" loading="lazy" alt="Illustration 42"></div>
+<div class="card" onclick="openLightbox(42)"><img src="images/thumbs/43.jpg" loading="lazy" alt="Illustration 43"></div>
+<div class="card" onclick="openLightbox(43)"><img src="images/thumbs/44.jpg" loading="lazy" alt="Illustration 44"></div>
+<div class="card" onclick="openLightbox(44)"><img src="images/thumbs/45.jpg" loading="lazy" alt="Illustration 45"></div>
+<div class="card" onclick="openLightbox(45)"><img src="images/thumbs/46.jpg" loading="lazy" alt="Illustration 46"></div>
+<div class="card" onclick="openLightbox(46)"><img src="images/thumbs/47.jpg" loading="lazy" alt="Illustration 47"></div>
+</div>
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" onclick="closeLightbox()">✕</button>
+  <img id="lb-img" src="" alt="Illustration">
+  <div class="lb-nav">
+    <button onclick="navigate(-1)">← Prev</button>
+    <button onclick="navigate(1)">Next →</button>
+  </div>
+  <div class="lb-counter" id="lb-counter"></div>
+</div>
+<footer>
+  <div class="copyright">
+    <strong>© 2026 Anna Lovsky &nbsp;·&nbsp; Lovsky Illustrations</strong>
+    All rights reserved. No reproduction, distribution, or use permitted without express written consent.
+  </div>
+  <p class="legal">All illustrations contained in this collection are the exclusive intellectual property of Anna Lovsky. Reproduction, copying, modification, distribution, public display, or any other use of these works — in whole or in part, in any medium or format — is strictly prohibited without prior written permission from the artist. Unauthorized use will be subject to legal action.</p>
+</footer>
+<script>
+const imgs = [
+  "images/full/01.jpg",
+  "images/full/02.jpg",
+  "images/full/03.jpg",
+  "images/full/04.jpg",
+  "images/full/05.jpg",
+  "images/full/06.jpg",
+  "images/full/07.jpg",
+  "images/full/08.jpg",
+  "images/full/09.jpg",
+  "images/full/10.jpg",
+  "images/full/11.jpg",
+  "images/full/12.jpg",
+  "images/full/13.jpg",
+  "images/full/14.jpg",
+  "images/full/15.jpg",
+  "images/full/16.jpg",
+  "images/full/17.jpg",
+  "images/full/18.jpg",
+  "images/full/19.jpg",
+  "images/full/20.jpg",
+  "images/full/21.jpg",
+  "images/full/22.jpg",
+  "images/full/23.jpg",
+  "images/full/24.jpg",
+  "images/full/25.jpg",
+  "images/full/26.jpg",
+  "images/full/27.jpg",
+  "images/full/28.jpg",
+  "images/full/29.jpg",
+  "images/full/30.jpg",
+  "images/full/31.jpg",
+  "images/full/32.jpg",
+  "images/full/33.jpg",
+  "images/full/34.jpg",
+  "images/full/35.jpg",
+  "images/full/36.jpg",
+  "images/full/37.jpg",
+  "images/full/38.jpg",
+  "images/full/39.jpg",
+  "images/full/40.jpg",
+  "images/full/41.jpg",
+  "images/full/42.jpg",
+  "images/full/43.jpg",
+  "images/full/44.jpg",
+  "images/full/45.jpg",
+  "images/full/46.jpg",
+  "images/full/47.jpg"
+];
+let cur = 0;
+function openLightbox(i) { cur=i; document.getElementById('lb-img').src=imgs[i]; document.getElementById('lb-counter').textContent=(i+1)+' / '+imgs.length; document.getElementById('lightbox').classList.add('active'); }
+function closeLightbox() { document.getElementById('lightbox').classList.remove('active'); }
+function navigate(d) { cur=(cur+d+imgs.length)%imgs.length; document.getElementById('lb-img').src=imgs[cur]; document.getElementById('lb-counter').textContent=(cur+1)+' / '+imgs.length; }
+document.getElementById('lightbox').addEventListener('click',function(e){ if(e.target===this)closeLightbox(); });
+document.addEventListener('keydown',function(e){ if(!document.getElementById('lightbox').classList.contains('active'))return; if(e.key==='Escape')closeLightbox(); if(e.key==='ArrowLeft')navigate(-1); if(e.key==='ArrowRight')navigate(1); });
+</script>
+</body>
+</html>
